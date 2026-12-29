@@ -51,5 +51,4 @@ fastlane/test_output
 ios/fastlane/.env
 *.p8
 
-config.bat
 node_modules

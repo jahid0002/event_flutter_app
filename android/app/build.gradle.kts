@@ -61,6 +61,3 @@ dependencies {
     implementation("com.onesignal:OneSignal:[4.8.6, 5.0.0)")
 }
 
-// >> GIT_ALL_IN_ONE:preBuildStartApi
-tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
-// << GIT_ALL_IN_ONE:preBuildStartApi
